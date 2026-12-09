@@ -1,8 +1,8 @@
-# Dubai geospatial grid demo
+# Dubai Geospatial Grid Demo
 
-A companion to the [Dubai PM₂.₅ cross-site forecasting study](https://github.com/aldaqrouqtaysir/dubai-pm25-cross-site-forecasting).
+[**Open the executed notebook**](Dubai_Geospatial_Grid_Demo.ipynb) · [Original PM₂.₅ study](https://github.com/aldaqrouqtaysir/dubai-pm25-cross-site-forecasting) · [Run locally](#run-the-notebook)
 
-How much location detail does a coarse weather grid provide for four neighborhood sites? With nearest-grid-point sampling on the 0.25° ERA5 grid, **three study sites share one grid point and one site uses its eastern neighbor**. The three sites assigned to the same point receive the same hourly ERA5 temperature series. The [executed notebook](Dubai_Geospatial_Grid_Demo.ipynb) shows the two series and demonstrates how to sample a finer elevation raster using two illustrative points.
+How much location detail can a coarse weather grid provide? On the **0.25° ERA5 grid**, three Dubai study sites share one grid point and the fourth uses its eastern neighbor. The three sites in the same cell receive the same hourly temperature series. The notebook plots both series, then demonstrates nearest-grid selection with xarray and **30 m Copernicus GLO-30** elevation sampling with Rasterio.
 
 The study sites are represented by counts per ERA5 grid point. The two illustrative points are independently chosen locations for demonstrating the coordinate transform and raster sampling. The analysis covers two days of historical reanalysis and describes the inputs available for a local modeling exercise. Evaluating forecasts would require matched air-temperature observations, held-out sites and times, and weather inputs available at forecast issue time.
 
